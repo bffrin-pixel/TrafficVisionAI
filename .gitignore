@@ -1,0 +1,27 @@
+# Python environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Model weights and training outputs
+*.pt
+*.onnx
+*.engine
+runs/
+
+# Large datasets
+dataset/raw/
+dataset/processed/
+dataset/images/
+dataset/videos/
+
+# VS Code personal settings
+.vscode/
